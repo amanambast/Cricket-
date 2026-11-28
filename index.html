@@ -1,0 +1,43 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,maximum-scale=1,user-scalable=no">
+<meta name="theme-color" content="#071b16">
+<title>Aman Cricket 3D</title>
+<link rel="manifest" href="manifest.json">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div id="app">
+  <header><div><b>AMAN CRICKET <span>3D</span></b><small>ADVANCED EDITION • PLAYABLE DEMO</small></div><button id="pauseBtn">Ⅱ</button></header>
+  <section id="scorebar">
+    <div><small>YOUR TEAM</small><strong id="runs">0/0</strong></div>
+    <div><small>OVERS</small><strong id="overs">0.0</strong></div>
+    <div><small>RUN RATE</small><strong id="rr">0.00</strong></div>
+    <div><small>MODE</small><strong>T20</strong></div>
+  </section>
+  <main id="stage">
+    <canvas id="game"></canvas>
+    <div id="hint">WAIT FOR THE BALL • TIME YOUR SHOT</div>
+    <div id="result"></div>
+    <div id="pauseOverlay" class="hidden"><div class="modal"><h2>Match Paused</h2><button id="resumeBtn">RESUME</button><button id="restartBtn">RESTART MATCH</button></div></div>
+  </main>
+  <section id="controls">
+    <div class="shotrow">
+      <button class="shot" data-shot="defend">DEFEND</button>
+      <button class="shot" data-shot="drive">DRIVE</button>
+      <button class="shot" data-shot="loft">LOFT</button>
+      <button class="shot" data-shot="pull">PULL</button>
+    </div>
+    <div class="bottomrow">
+      <label>POWER <input id="power" type="range" min="35" max="100" value="75"></label>
+      <button id="bowlBtn">NEXT BALL</button>
+    </div>
+    <p id="message">Tap NEXT BALL. Choose a shot as the ball approaches.</p>
+  </section>
+  <footer>Original fan-made cricket prototype • Not affiliated with any official league or game.</footer>
+</div>
+<script type="module" src="game.js"></script>
+</body>
+</html>
